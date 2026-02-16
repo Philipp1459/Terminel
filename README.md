@@ -1,0 +1,2 @@
+# Terminel
+NO INSTALL DIS
